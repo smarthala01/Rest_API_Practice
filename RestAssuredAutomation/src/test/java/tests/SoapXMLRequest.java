@@ -1,0 +1,14 @@
+package tests;
+
+import org.testng.annotations.Test;
+
+import static io.restassured.RestAssured.baseURI;;
+
+public class SoapXMLRequest {
+
+	@Test
+	public void validateSoapXML()
+	{
+		baseURI="";
+	}
+}

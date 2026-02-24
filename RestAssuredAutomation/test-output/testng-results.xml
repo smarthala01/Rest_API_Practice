@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-30T16:40:46 PST" name="Default suite" finished-at="2026-01-30T16:40:47 PST" duration-ms="1455">
+    <groups>
+    </groups>
+    <test started-at="2026-01-30T16:40:46 PST" name="Default test" finished-at="2026-01-30T16:40:47 PST" duration-ms="1455">
+      <class name="tests.JSONSchemaValidator">
+        <test-method signature="get()[pri:0, instance:tests.JSONSchemaValidator@2145b572]" started-at="2026-01-30T16:40:46 PST" name="get" finished-at="2026-01-30T16:40:47 PST" duration-ms="1426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- get -->
+      </class> <!-- tests.JSONSchemaValidator -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
